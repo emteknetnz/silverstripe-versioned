@@ -1,0 +1,29 @@
+---
+Name: versioned-rest-admin
+---
+SilverStripe\Admin\Api\ResourceRegistry:
+  served_classes:
+    - class: SilverStripe\Versioned\ChangeSet
+      module: versioned
+      name: change-sets
+      permission: CMS_ACCESS_CampaignAdmin
+      filter:
+        IsInferred: 0
+SilverStripe\Admin\Api\ActionRegistry:
+  actions:
+    - name: add-item
+      classes: [SilverStripe\Versioned\ChangeSet]
+      can: canEdit
+      handler: SilverStripe\Versioned\Api\AddItemHandler
+    - name: remove-item
+      classes: [SilverStripe\Versioned\ChangeSet]
+      can: canEdit
+      handler: SilverStripe\Versioned\Api\RemoveItemHandler
+    - name: publish
+      classes: [SilverStripe\Versioned\ChangeSet]
+      can: canPublish
+      handler: SilverStripe\Versioned\Api\PublishChangeSetHandler
+SilverStripe\Admin\Api\ApiController:
+  sub_resources:
+    - name: items
+      list: SilverStripe\Versioned\Api\ChangeSetItemsHandler

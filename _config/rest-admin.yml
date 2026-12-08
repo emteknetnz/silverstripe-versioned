@@ -27,3 +27,7 @@ SilverStripe\Admin\Api\ApiController:
   sub_resources:
     - name: items
       list: SilverStripe\Versioned\Api\ChangeSetItemsHandler
+  resource_handlers:
+    - module: versioned
+      name: archive
+      handler: SilverStripe\Versioned\Api\ArchiveHandler

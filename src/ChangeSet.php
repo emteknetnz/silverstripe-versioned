@@ -268,7 +268,7 @@ class ChangeSet extends DataObject
      *
      * @return array
      */
-    protected function calculateImplicit()
+    public function calculateImplicit()
     {
         /** @var string[][] $explicit List of all items that have been explicitly added to this ChangeSet */
         $explicit = [];

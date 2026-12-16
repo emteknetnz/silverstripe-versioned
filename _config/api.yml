@@ -1,0 +1,10 @@
+---
+Name: versioned-api
+OnlyIf:
+  ModuleExists: silverstripe/admin
+---
+SilverStripe\Admin\Api\ApiController:
+  resource_handlers:
+    - module: versioned
+      name: archive
+      handler: SilverStripe\Versioned\Api\ArchiveHandler

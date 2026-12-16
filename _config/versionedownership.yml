@@ -16,3 +16,11 @@ OnlyIf:
 SilverStripe\Admin\LeftAndMain:
   extensions:
     RecursivePublishableHandler: SilverStripe\Versioned\RecursivePublishableHandler
+---
+Name: versionedownership-api
+OnlyIf:
+  ModuleExists: silverstripe/admin
+---
+SilverStripe\Admin\Api\RecordWriter:
+  extensions:
+    RecursivePublishOnApiWrite: SilverStripe\Versioned\RecursivePublishOnApiWrite

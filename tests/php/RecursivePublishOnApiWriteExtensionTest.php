@@ -12,13 +12,13 @@ use SilverStripe\Security\SecurityToken;
 use SilverStripe\SiteConfig\SiteConfig;
 use SilverStripe\Versioned\ChangeSet;
 use SilverStripe\Versioned\ChangeSetItem;
-use SilverStripe\Versioned\Tests\RecursivePublishOnApiWriteTest\ApiPublishChild;
-use SilverStripe\Versioned\Tests\RecursivePublishOnApiWriteTest\ApiPublishOwner;
-use SilverStripe\Versioned\Tests\RecursivePublishOnApiWriteTest\ApiPublishStaged;
-use SilverStripe\Versioned\Tests\RecursivePublishOnApiWriteTest\ApiPublishVersionsOnly;
+use SilverStripe\Versioned\Tests\RecursivePublishOnApiWriteExtensionTest\ApiPublishChild;
+use SilverStripe\Versioned\Tests\RecursivePublishOnApiWriteExtensionTest\ApiPublishOwner;
+use SilverStripe\Versioned\Tests\RecursivePublishOnApiWriteExtensionTest\ApiPublishStaged;
+use SilverStripe\Versioned\Tests\RecursivePublishOnApiWriteExtensionTest\ApiPublishVersionsOnly;
 use SilverStripe\Versioned\Versioned;
 
-class RecursivePublishOnApiWriteTest extends ApiTestCase
+class RecursivePublishOnApiWriteExtensionTest extends ApiTestCase
 {
     protected $usesDatabase = true;
 

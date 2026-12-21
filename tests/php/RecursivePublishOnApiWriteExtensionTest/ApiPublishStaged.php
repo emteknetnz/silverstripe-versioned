@@ -1,29 +1,23 @@
 <?php
 
-namespace SilverStripe\Versioned\Tests\RecursivePublishOnApiWriteTest;
+namespace SilverStripe\Versioned\Tests\RecursivePublishOnApiWriteExtensionTest;
 
 use SilverStripe\Dev\TestOnly;
 use SilverStripe\Forms\FieldList;
 use SilverStripe\Forms\TextField;
 use SilverStripe\ORM\DataObject;
+use SilverStripe\Versioned\Versioned;
 
-/**
- * @method ApiPublishChild Child()
- */
-class ApiPublishOwner extends DataObject implements TestOnly
+class ApiPublishStaged extends DataObject implements TestOnly
 {
-    private static string $table_name = 'ApiPublishOwner';
+    private static string $table_name = 'ApiPublishStaged';
 
     private static array $db = [
         'Title' => 'Varchar',
     ];
 
-    private static array $has_one = [
-        'Child' => ApiPublishChild::class,
-    ];
-
-    private static array $owns = [
-        'Child',
+    private static array $extensions = [
+        Versioned::class,
     ];
 
     public function getCMSFields()

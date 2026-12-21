@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SilverStripe\Versioned;
 
-use SilverStripe\Admin\Api\RecordWriter;
+use SilverStripe\Admin\Api\Records\RecordWriter;
 use SilverStripe\Core\Extension;
 use SilverStripe\ORM\DataObject;
 
@@ -15,7 +15,7 @@ use SilverStripe\ORM\DataObject;
  *
  * @extends Extension<RecordWriter>
  */
-class RecursivePublishOnApiWrite extends Extension
+class RecursivePublishOnApiWriteExtension extends Extension
 {
     /**
      * @param string[] $keys The sent API keys

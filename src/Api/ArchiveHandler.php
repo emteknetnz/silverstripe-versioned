@@ -6,7 +6,7 @@ namespace SilverStripe\Versioned\Api;
 
 use SilverStripe\Admin\Api\ApiController;
 use SilverStripe\Admin\Api\ApiException;
-use SilverStripe\Admin\Api\RecordLister;
+use SilverStripe\Admin\Api\Records\RecordLister;
 use SilverStripe\Admin\Api\ResourceHandler;
 use SilverStripe\Admin\Api\ResourceRegistry;
 use SilverStripe\Admin\Api\ServedClass;
@@ -126,6 +126,7 @@ class ArchiveHandler implements ResourceHandler
         if (!$record->isArchived()) {
             throw new ApiException(409, 'not_archived', _t(__CLASS__ . '.NOT_ARCHIVED', 'The record is not archived.'));
         }
+        // Jig sabotage switch, removed before the pull requests (see Sabotage)
         if (!Sabotage::isOn('restore-skips-check') && !$record->canRestoreToDraft($member)) {
             throw new ApiException(403, 'forbidden', _t(__CLASS__ . '.FORBIDDEN_RESTORE', 'You cannot restore this record.'));
         }

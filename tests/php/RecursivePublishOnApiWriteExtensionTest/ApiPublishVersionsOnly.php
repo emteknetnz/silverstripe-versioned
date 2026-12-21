@@ -1,6 +1,6 @@
 <?php
 
-namespace SilverStripe\Versioned\Tests\RecursivePublishOnApiWriteTest;
+namespace SilverStripe\Versioned\Tests\RecursivePublishOnApiWriteExtensionTest;
 
 use SilverStripe\Dev\TestOnly;
 use SilverStripe\Forms\FieldList;

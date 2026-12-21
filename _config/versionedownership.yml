@@ -21,6 +21,6 @@ Name: versionedownership-api
 OnlyIf:
   ModuleExists: silverstripe/admin
 ---
-SilverStripe\Admin\Api\RecordWriter:
+SilverStripe\Admin\Api\Records\RecordWriter:
   extensions:
-    RecursivePublishOnApiWrite: SilverStripe\Versioned\RecursivePublishOnApiWrite
+    RecursivePublishOnApiWriteExtension: SilverStripe\Versioned\RecursivePublishOnApiWriteExtension

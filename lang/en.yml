@@ -1,4 +1,8 @@
 en:
+  SilverStripe\Versioned\Api\PublishHandler:
+    FAILED: 'The record could not be published.'
+  SilverStripe\Versioned\Api\UnpublishHandler:
+    NOT_PUBLISHED: 'The record is not published.'
   SilverStripe\Versioned\ChangeSet:
     EMPTY: Empty
     ITEMS_CHANGES:
